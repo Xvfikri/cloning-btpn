@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+
+button {
+  cursor: pointer;
+}
+
+
+.back-button button {
+    background-color: #7c6a55;
+}

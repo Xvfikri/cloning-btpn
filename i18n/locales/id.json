@@ -1,0 +1,66 @@
+{
+  "navbar": {
+    "about": "Tentang Kami",
+    "products": "Produk & Layanan",
+    "investors": "Hubungan Investor",
+    "information": "Informasi",
+    "career": "Karir",
+    "contact": "Hubungi Kami"
+  },
+  "menu": {
+    "tentang": {
+      "profil": "Profil Perusahaan",
+      "visi": "Visi & Misi",
+      "manajemen": "Manajemen",
+      "daya": "Sumber Daya Manusia",
+      "ventura": "Modal Ventura"
+    },
+    "produk": {
+      "pendanaan": "Pendanaan",
+      "pembiayaan": "Pembiayaan",
+      "promo": "Promo",
+      "sbsn": "SBSN"
+    },
+    "investor": {
+      "pemegang": "Pemegang Saham",
+      "info": "Informasi Perusahaan",
+      "keberlanjutan": "Keberlanjutan",
+      "tahunan": "Laporan Tahunan",
+      "keuangan": "Laporan Keuangan",
+      "tataKelola": "Tata Kelola Perusahaan",
+      "laporanTataKelola": "Laporan Tata Kelola",
+      "keterbukaan": "Keterbukaan Informasi",
+      "rups": "RUPS",
+      "lembaga": "Lembaga Pemeringkat"
+    },
+    "informasi": {
+      "informasi": "Berita & Informasi",
+      "siaran": "Siaran Pers",
+      "karya": "Corporate Actions"
+    },
+    "hubungi": {
+      "kantor": "Kantor Cabang",
+      "atm": "Lokasi ATM",
+      "layanan": "Layanan Pelanggan"
+    }
+  },
+  "welcome": "Selamat Datang di BTPN Syariah",
+  "footer": {
+    "headOffice": "Kantor Pusat",
+    "address": "Menara SMBC Lt.12 – CBD Mega Kuningan\nJl. Dr. Ide Anak Agung Gde Agung Kav 5.5 – 5.6\nJakarta Selatan 12950",
+    "contactUs": "Hubungi Kami",
+    "contactCenter": "Contact Center",
+    "disclaimer": "BTPN Syariah berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK), dan Bank Indonesia serta merupakan peserta penjaminan Lembaga Penjamin Simpanan (LPS). Maksimum nilai simpanan yang dijamin LPS per nasabah per bank adalah Rp2 miliar."
+  },
+  "content": {
+    "commitment": "BTPN Syariah berkomitmen memberikan kesempatan bagi setiap umat untuk mewujudkan niat baik lebih cepat, membangun hidup yang lebih berarti serta memberikan dampak yang bermakna bagi jutaan rakyat Indonesia.",
+    "tagline": "Kami berbeda, Kami #bankirpemberdaya",
+    "nisbah": "NISBAH",
+    "seeAll": "Lihat semua",
+    "product": "Produk",
+    "period": "Jangka Waktu/Tipe",
+    "customerRate": "Nisbah Nasabah",
+    "bankRate": "Nisbah Bank",
+    "backToTop": "Kembali ke Atas"
+  }
+}

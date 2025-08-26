@@ -1,0 +1,66 @@
+{
+  "navbar": {
+    "about": "About Us",
+    "products": "Products & Services",
+    "investors": "Investor Relations",
+    "information": "Information",
+    "career": "Career",
+    "contact": "Contact Us"
+  },
+  "menu": {
+    "tentang": {
+      "profil": "Company Profile",
+      "visi": "Vision & Mission",
+      "manajemen": "Management",
+      "daya": "Human Resources",
+      "ventura": "Venture Capital"
+    },
+    "produk": {
+      "pendanaan": "Funding",
+      "pembiayaan": "Financing",
+      "promo": "Promotions",
+      "sbsn": "Islamic Government Securities"
+    },
+    "investor": {
+      "pemegang": "Shareholders",
+      "info": "Company Information",
+      "keberlanjutan": "Sustainability",
+      "tahunan": "Annual Report",
+      "keuangan": "Financial Report",
+      "tataKelola": "Corporate Governance",
+      "laporanTataKelola": "Governance Report",
+      "keterbukaan": "Public Disclosure",
+      "rups": "General Meeting",
+      "lembaga": "Rating Agencies"
+    },
+    "informasi": {
+      "informasi": "News & Information",
+      "siaran": "Press Release",
+      "karya": "Corporate Actions"
+    },
+    "hubungi": {
+      "kantor": "Branch Offices",
+      "atm": "ATM Locations",
+      "layanan": "Customer Service"
+    }
+  },
+  "welcome": "Welcome to BTPN Syariah",
+  "footer": {
+    "headOffice": "Head Office",
+    "address": "Menara SMBC Lt.12 – CBD Mega Kuningan\nJl. Dr. Ide Anak Agung Gde Agung Kav 5.5 – 5.6\nJakarta Selatan 12950",
+    "contactUs": "Contact Us",
+    "contactCenter": "Contact Center",
+    "disclaimer": "BTPN Syariah is licensed and supervised by the Financial Services Authority (OJK) and Bank Indonesia and is a participant in the Deposit Insurance Corporation (LPS) guarantee. The maximum deposit value guaranteed by LPS per customer per bank is IDR 2 billion."
+  },
+  "content": {
+    "commitment": "BTPN Syariah is committed to providing opportunities for every person to realize good intentions faster, build a more meaningful life and provide meaningful impact for millions of Indonesian people.",
+    "tagline": "We are different, We are #empoweringbankers",
+    "nisbah": "PROFIT SHARING",
+    "seeAll": "View all",
+    "product": "Product",
+    "period": "Period/Type",
+    "customerRate": "Customer Rate",
+    "bankRate": "Bank Rate",
+    "backToTop": "Back to Top"
+  }
+}
